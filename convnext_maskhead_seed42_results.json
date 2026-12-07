@@ -1,0 +1,118 @@
+{
+  "run": "convnext_maskhead_seed42",
+  "cfg": {
+    "SEED": 42,
+    "IMG_SIZE": 224,
+    "BATCH_SIZE": 32,
+    "EPOCHS": 8,
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "PATIENCE": 3,
+    "MASK_WEIGHT": 1.0,
+    "NUM_WORKERS": 2,
+    "SPLIT": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "DATA_ROOT": "/kaggle/input/datasets/tawsifurrahman/covid19-radiography-database/COVID-19_Radiography_Dataset",
+    "PAK_DIR": "/kaggle/input/datasets/muhammadshahbazkhan/covid19-pakistani-patients-xray-image-dataset/LOCALDATA",
+    "CLASSES": [
+      "COVID",
+      "Normal",
+      "Viral Pneumonia"
+    ],
+    "OUT_DIR": "/kaggle/working"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.47030495925213534,
+      "train_acc": 0.7718487791081361,
+      "train_mask_loss": 0.7278558583492,
+      "val_loss": 0.2068698090758032,
+      "val_acc": 0.9516058073031236,
+      "val_mask_loss": 0.5883301797544594
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1141945415759373,
+      "train_acc": 0.9529555953615537,
+      "train_mask_loss": 0.5292998550383705,
+      "val_loss": 0.050449142275968945,
+      "val_acc": 0.9854817421909371,
+      "val_mask_loss": 0.4610471616376616
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.06822806760284003,
+      "train_acc": 0.9723767323465636,
+      "train_mask_loss": 0.42134068137437086,
+      "val_loss": 0.11871011451614412,
+      "val_acc": 0.978002639683238,
+      "val_mask_loss": 0.37260735748205426
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04129993688693407,
+      "train_acc": 0.9824644102950881,
+      "train_mask_loss": 0.34682808425746336,
+      "val_loss": 0.027891826670448056,
+      "val_acc": 0.989001319841619,
+      "val_mask_loss": 0.31650658062623555
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.022682790570491097,
+      "train_acc": 0.9889695484114264,
+      "train_mask_loss": 0.2972150177052932,
+      "val_loss": 0.07397399663378587,
+      "val_acc": 0.9885613726352838,
+      "val_mask_loss": 0.28304284105623967
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.010732982897920242,
+      "train_acc": 0.9955689638917696,
+      "train_mask_loss": 0.26679949860405583,
+      "val_loss": 0.03948077025066928,
+      "val_acc": 0.9868015838099428,
+      "val_mask_loss": 0.2511975220709816
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.006210402359730115,
+      "train_acc": 0.9975487885358726,
+      "train_mask_loss": 0.2506799314171427,
+      "val_loss": 0.04776234703773147,
+      "val_acc": 0.9894412670479542,
+      "val_mask_loss": 0.24594735090972777
+    }
+  ],
+  "radiography_test": {
+    "acc": 0.9898812142542894,
+    "macro_f1": 0.9844201450699647,
+    "macro_f1_ci": [
+      0.9776667057416348,
+      0.9909564067899991
+    ],
+    "recall": {
+      "COVID": 0.992633517495396,
+      "Normal": 0.9895356442119032,
+      "Viral Pneumonia": 0.9850746268656716
+    }
+  },
+  "pakistani": {
+    "acc": 0.7511111111111111,
+    "macro_f1": 0.31655027408575503,
+    "macro_f1_ci": [
+      0.29129740545294636,
+      0.3464774335197084
+    ],
+    "recall": {
+      "COVID": 0.8538461538461538,
+      "Normal": 0.08333333333333333,
+      "Viral Pneumonia": 0.0
+    }
+  }
+}
