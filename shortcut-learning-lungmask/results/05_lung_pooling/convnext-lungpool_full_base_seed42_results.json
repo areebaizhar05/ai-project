@@ -1,0 +1,190 @@
+{
+  "run": "convnext-lungpool_full_base_seed42",
+  "cfg": {
+    "MODE": "full",
+    "ARCH": "lungpool",
+    "ADV_LAMBDA": 1.0,
+    "ADV_WEIGHT": 1.0,
+    "MITIGATE": false,
+    "MITIGATE_P": 1,
+    "SEED": 42,
+    "IMG_SIZE": 224,
+    "BORDER_FRAC": 0.15,
+    "MASK_DILATE": 0.02,
+    "CROP_MARGIN": 0.05,
+    "MAKE_MASKS": false,
+    "MASK_FILE": null,
+    "BATCH_SIZE": 32,
+    "EPOCHS": 8,
+    "LR": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "PATIENCE": 3,
+    "LABEL_SMOOTHING": 0.0,
+    "NUM_WORKERS": 4,
+    "SPLIT": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "DATA_ROOT": "/kaggle/input/datasets/tawsifurrahman/covid19-radiography-database/COVID-19_Radiography_Dataset",
+    "PAK_DIR": "/kaggle/input/datasets/muhammadshahbazkhan/covid19-pakistani-patients-xray-image-dataset",
+    "CLASSES": [
+      "COVID",
+      "Normal",
+      "Viral Pneumonia"
+    ],
+    "OUT_DIR": "/kaggle/working"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.43782967951914736,
+      "train_acc": 0.7993777693975677,
+      "val_loss": 0.12659480600067555,
+      "val_acc": 0.9194896612406511,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.5545997223493822
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.10313454873156495,
+      "train_acc": 0.9575751861977939,
+      "val_loss": 0.0569738739985912,
+      "val_acc": 0.9788825340959085,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.8482836399575131
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.07874435393253512,
+      "train_acc": 0.9651173753181861,
+      "val_loss": 0.07162532952294128,
+      "val_acc": 0.968763748350198,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.9540452601799487
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04739616801265981,
+      "train_acc": 0.9791647025549166,
+      "val_loss": 0.09177802535908086,
+      "val_acc": 0.9802023757149142,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.9866142981514305
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.02944694884569914,
+      "train_acc": 0.9879324974073725,
+      "val_loss": 0.02723448509715081,
+      "val_acc": 0.9872415310162781,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.996146530673345
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.015051974874200152,
+      "train_acc": 0.9938719713396813,
+      "val_loss": 0.031913195837090784,
+      "val_acc": 0.9903211614606248,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.9988944427261528
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.007567365793531576,
+      "train_acc": 0.9969831243518431,
+      "val_loss": 0.03257064343790871,
+      "val_acc": 0.9942806863176419,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.999683127561795
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.004654588118456571,
+      "train_acc": 0.9982087300839069,
+      "val_loss": 0.03274547957654,
+      "val_acc": 0.9951605807303123,
+      "adv_train_acc": null,
+      "adv_val_acc": null,
+      "lam": 0.9999092042625952
+    }
+  ],
+  "radiography_test": {
+    "n": 2273,
+    "acc": 0.9885613726352838,
+    "bal_acc": 0.9931442088920526,
+    "macro_f1": 0.9859962468199327,
+    "macro_f1_ci": [
+      0.9800403914865724,
+      0.9913976079168882
+    ]
+  },
+  "radiography_test_as_border": {
+    "n": 2273,
+    "acc": 0.8438187417509899,
+    "bal_acc": 0.8963611362385012,
+    "macro_f1": 0.8151165459844941,
+    "macro_f1_ci": [
+      0.7959919545146276,
+      0.8335661137937475
+    ]
+  },
+  "radiography_test_as_lungmask": {
+    "n": 2273,
+    "acc": 0.40123185217773866,
+    "bal_acc": 0.6951552456244109,
+    "macro_f1": 0.44684823357814646,
+    "macro_f1_ci": [
+      0.42639144997203027,
+      0.4666705251369387
+    ]
+  },
+  "radiography_test_as_lungcrop": {
+    "n": 2273,
+    "acc": 0.6022877254729433,
+    "bal_acc": 0.7996446984334765,
+    "macro_f1": 0.6276215700926007,
+    "macro_f1_ci": [
+      0.6052993272145186,
+      0.6491076716904342
+    ]
+  },
+  "radiography_test_as_lungmasked": {
+    "n": 2273,
+    "acc": 0.9304883413990321,
+    "bal_acc": 0.8887860662840449,
+    "macro_f1": 0.8966318534867618,
+    "macro_f1_ci": [
+      0.8785142594703912,
+      0.9137837910089757
+    ]
+  },
+  "pakistani": {
+    "n": 450,
+    "acc": 0.7911111111111111,
+    "bal_acc": 0.4564102564102564,
+    "macro_f1": 0.4455569461827284,
+    "macro_f1_ci": [
+      0.4334995737425405,
+      0.45723184797596106
+    ]
+  },
+  "pakistani_qc_passed": {
+    "n": 363,
+    "acc": 0.8154269972451791,
+    "bal_acc": 0.4728434504792332,
+    "macro_f1": 0.4505327245053272,
+    "macro_f1_ci": [
+      0.4385692068429238,
+      0.46199984277530376
+    ]
+  }
+}

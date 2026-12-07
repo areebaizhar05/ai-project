@@ -1,0 +1,7 @@
+folder,run,MODE,ARCH,full_image_acc,full_image_bal_acc,full_image_macro_f1,border_only_acc,border_only_bal_acc,border_only_macro_f1,lungs_hidden_acc,lungs_hidden_bal_acc,lungs_hidden_macro_f1,lungs_only_acc,lungs_only_bal_acc,lungs_only_macro_f1,pak_acc,pak_bal_acc,pak_macro_f1,pak_qc_acc,pak_qc_bal_acc,pak_qc_macro_f1
+01_baseline,Baseline,full,standard,0.9903,0.9863,0.987,0.7444,0.8365,0.7214,,,,,,,0.7822,0.4583,0.4518,,,
+02a_lung_only_run1,"Lung-only, run 1",lungmask,standard,0.5979,0.6703,0.6301,0.2578,0.3905,0.2295,,,,0.971,0.9711,0.9651,0.8156,0.5269,0.5309,0.832,0.516,0.5131
+02b_lung_only_run2,"Lung-only, run 2",lungmask,standard,0.4065,0.5552,0.4719,0.2635,0.4109,0.2586,0.2495,0.3651,0.1895,0.967,0.9738,0.9644,0.8089,0.4949,0.4906,0.8264,0.4876,0.4685
+03_lung_masked,Lung-masked (shortcut test),lungmasked,standard,0.9718,,0.9463,0.9657,,0.95,0.9881,,0.9832,0.2429,,0.1469,0.7133,,0.44,0.7245,,0.45
+04_grl,GRL (architecture fix),full,grl,0.9833,0.9799,0.9779,0.8209,0.5752,0.5772,0.773,0.4795,0.4883,0.4769,0.7112,0.5543,0.8044,0.5205,0.5241,0.8264,0.5212,0.5226
+05_lung_pooling,Lung pooling (architecture fix),full,lungpool,0.9886,0.9931,0.986,0.8438,0.8964,0.8151,0.9305,0.8888,0.8966,0.4012,0.6952,0.4468,0.7911,0.4564,0.4456,0.8154,0.4728,0.4505

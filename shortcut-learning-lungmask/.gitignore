@@ -1,0 +1,8 @@
+# data and large generated files
+*.npz
+lung_masks_index.csv
+*.pth
+*.pt
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
